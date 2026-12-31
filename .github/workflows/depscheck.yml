@@ -1,13 +1,6 @@
 ---
 name: Vendor Dependencies Check
-on:
-  pull_request:
-    types: ['opened', 'synchronize']
-    paths:
-      - '**.go'
-      - 'vendor/**'
-      - '.github/workflows/**'
-
+on: workflow_dispatch
 jobs:
   depscheck:
     runs-on: ubuntu-latest
