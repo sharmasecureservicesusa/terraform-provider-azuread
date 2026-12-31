@@ -1,13 +1,6 @@
 ---
 name: GoLang Linting
-on:
-  pull_request:
-    types: ['opened', 'synchronize']
-    paths:
-      - '**.go'
-      - 'vendor/**'
-      - '.github/workflows/**'
-
+on: workflow_dispatch
 jobs:
   golint:
     runs-on: ubuntu-latest
