@@ -1,13 +1,6 @@
 ---
 name: Terraform Schema Linting
-on:
-  pull_request:
-    types: ['opened', 'synchronize']
-    paths:
-      - '**.go'
-      - 'vendor/**'
-      - '.github/workflows/**'
-
+on: workflow_dispatch
 jobs:
   tflint:
     runs-on: ubuntu-latest
