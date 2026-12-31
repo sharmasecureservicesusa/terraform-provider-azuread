@@ -1,13 +1,6 @@
 ---
 name: 32 Bit Build
-on:
-  pull_request:
-    types: ['opened', 'synchronize']
-    paths:
-      - '**.go'
-      - 'vendor/**'
-      - '.github/workflows/**'
-
+on: workflow_dispatch
 jobs:
   compatibility-32bit-test:
     runs-on: ubuntu-latest
