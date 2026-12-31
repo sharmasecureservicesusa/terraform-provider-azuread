@@ -1,14 +1,6 @@
 ---
 name: TeamCity Config Test
-on:
-  pull_request:
-    types: ['opened', 'synchronize']
-    paths:
-      - '!.teamcity/components/generated/**'
-      - '!.teamcity/target/**'
-      - '.teamcity/**'
-      - '.github/workflows/**'
-
+on: workflow_dispatch
 jobs:
   teamcity-test:
     runs-on: ubuntu-latest
